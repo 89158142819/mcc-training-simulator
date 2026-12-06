@@ -14,6 +14,8 @@
 
 ## Публикация
 
+Публикация проверяется автоматически при каждом обновлении ветки `main`.
+
 Сайт публикуется через GitHub Actions в GitHub Pages. В настройках репозитория откройте **Settings → Pages** и убедитесь, что в поле **Build and deployment → Source** выбрано **GitHub Actions**. После успешного workflow сайт будет доступен по адресу:
 
 https://89158142819.github.io/mcc-training-simulator/
